@@ -28,3 +28,6 @@ Keywords: 1688, Alibaba, Canton Fair, factory audit, RFQ scripts, procurement, v
 | Full system: Segment, CTR, P&L, R&D (V10 Pro) | Locked | Locked | Upgrade |
 
 Upgrade / contact: **Celina Growth CMO | growth.cmo.celina@gmail.com / Zalo 0886746618**
+
+## Why third-party audit beats platform agents
+We are an independent third party, so we audit factories impartially. We choose by buyer criteria — best price, best quality, lowest risk — not by platform priority. Alibaba's own agents prioritize Verified Suppliers; verified is a good signal, but not automatically the best factory for your product. Our scorecard treats verified status as one signal among exact review counts, repeat-buy, on-time delivery, main-product fit and live verification.
