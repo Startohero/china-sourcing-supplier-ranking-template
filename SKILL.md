@@ -1,6 +1,6 @@
 ---
 name: supplier-search-ranking
-version: 1.1.0
+version: 1.2.0
 tier: free
 description: Find suppliers on 1688 and Alibaba in the browser, rank the top suppliers, and write an immediate action note for Top 1; use when the user has a product/candidate that needs sourcing.
 ---
@@ -38,10 +38,18 @@ At minimum, the Free edition must answer: **where to buy, which supplier to cont
 - **Top 1 Action Note:** immediate actions, a short sample RFQ, data to verify, and the stop gate before buying samples.
 - A list of missing data and the smallest next step.
 
-## Free / Pro boundaries
-- Free: sourcing, Top 5 ranking, Top 1 Action Note, and a basic RFQ.
-- Pro Level 1 (VND 500,000): deep negotiation, supplier/legal due diligence, landed cost, P&L, order management, and QC.
-- Pro Level 2 (VND 1,000,000): Competitor Ads CTR Intelligence, Top 10 competitors' new winners/timeless products, and assortment building.
+## Factory Audit (Stage 2 core — separates real factories from trading companies)
+1. **Pre-Audit Criteria:** set the filter before searching. Example: 15 direct manufacturers in Guangdong/Zhejiang, ISO/BSCI, 3+ years export experience, on-time delivery >95%, trading companies excluded; output a comparison table. Works with Accio Work connected to the user's own Alibaba account; the user signs in themselves.
+2. **Supplier Scorecard & Red Flags:** is this product the factory's main product or side OEM work? Cross-check homepage claims vs spec sheet vs old buyer reviews. Exact review count first, never a vague label; mine 1–3 star review content to find recurring product flaws.
+3. **Live Verification (RFQ trap questions):** raw material source, mold lead time, live production-line video with today's date on paper. Flag evasive or inconsistent answers as red flags.
+4. **Evidence folder:** quotes, certificate PDFs, and spec sheets collected into one folder with a summary file.
+- Expert-over-expert detail rule: exact review counts, 1–3 star review content, repeat-buy and on-time percentages, MOQ price tiers. Missing data is labelled `UNVERIFIED`. Platform price is never landed cost.
+
+## Free / Pro boundaries (this repo line — matches README)
+- Free: 50+ suppliers, Top 5 ranking, Top 1 Action Note, basic RFQ.
+- Pro 1 ($6): deep RFQ, same-spec price comparison, factory verification.
+- Pro 2 ($20): factory audit scorecard, red flags, evidence system — the full version of this repo.
+- Funnel to the full system **R&D - From Star to Hero V10 - Eng** (Pro 1 VND 500,000 / Pro 2 VND 1,000,000): Segment, Competitor Ads CTR, P&L, R&D. Those live in V10 and in their own repos, not in this repo.
 
 ## Critical errors
 - Returning only an idea, with no suppliers/links/ranking, when the user asked for sourcing.
@@ -70,6 +78,6 @@ At minimum, the Free edition must answer: **where to buy, which supplier to cont
 5. **Volume:** scan 50 or more suppliers/listings, state the true total split by platform, keep everything together on Sheet 2, with the 5 best suppliers at the top of the table.
 6. **Top 5 priority:** shop rating ≥4.8, shop reviews over 1,000, repeat-purchase rate preferably over 55%, then spec/price/MOQ/OEM/SDS.
 7. **Shop reviews show the real number:** passing >1,000 in green text, not passing ≤1,000 in orange text; only mark NEEDS CHECK - REVIEWING when opening the shop/detail page still does not show the number. Ratings/repeat-purchase rates likewise show the real number when obtainable; if unverified, mark NEEDS CHECK - REVIEWING.
-8. Free opens the material + age Segment axes (2 of 5), STP, Beachhead, and Sheet 2 suppliers. Pro opens all 5 axes, Top 3 Competitors, and order economics. Brand line placement: Free at the top, Pro at the bottom.
+8. **Anti-duplication lane (18/12/2026):** this repo covers Stage 2 Sourcing only — supplier search, ranking, factory audit, RFQ. It does NOT contain Segment/STP (Stage 1 repo), Competitor Ads CTR (Stage 3 repo), or full landed-cost/P&L (manufacturing landed-cost repo). For those, show a locked preview + CTA to the matching repo / V10 Pro, never the full content. Brand line placement: Free at the top, Pro at the bottom.
 - **Versioned file naming:** every report/input-file update must be renamed V2, V3, ... so the user can see the new edition; never overwrite under the same old name.
 - **File versions (17/12/2026):** every user-requested update produces a new file with an incremented version (V2, V3, V4, ...) in the file name, **without overwriting older versions**. Keep the old files for comparison; state the newest version clearly at handoff.
